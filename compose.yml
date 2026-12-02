@@ -56,7 +56,7 @@ services:
       start_period: 30s
 
   filebrowser:
-    image: gtstef/filebrowser:2.0.2-stable
+    image: gtstef/filebrowser:2.1.0-stable
     container_name: filebrowser
     restart: unless-stopped
     user: ${PUID}:${PGID}
