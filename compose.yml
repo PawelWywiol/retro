@@ -72,7 +72,7 @@ services:
       - ${FILEBROWSER_PORT}:80
 
   gluetun:
-    image: qmcgaw/gluetun:v3.41.3
+    image: qmcgaw/gluetun:v3.41.4
     container_name: gluetun
     profiles: [minerva]
     restart: unless-stopped
